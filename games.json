@@ -1,0 +1,356 @@
+[
+  {
+    "id": 1,
+    "name": "多财多福",
+    "type": "slots",
+    "url": "https://liebaores.qidian2024.com/confirm/slots/7/index.html?code=12345",
+    "description": "(横版全屏)财神风格slots",
+    "remark": "URL地址中code=88888，code后面数字可替换为任意其他4到5位数字排列组合进入，每个code都对应一个新账号\n如遇到链接进不去情况，可进入合集地址，输入任意userid进入游戏即可",
+    "icon": "image1.png",
+    "screenshots": [
+      "image2.png",
+      "image3.png"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "多财多福(半屏)",
+    "type": "slots",
+    "url": "http://lmtest.qigame1024.com:9100/res/test/slotslive/0/index.html?code=12345",
+    "description": "(竖版半屏)财神风格slots",
+    "remark": "",
+    "icon": "image4.png",
+    "screenshots": [
+      "image5.png",
+      "image6.png",
+      "image7.png"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "捕鱼狂欢",
+    "type": "捕鱼",
+    "url": "http://lmtest.qigame1024.com:9100/res/test/fcarnival/25/index.html?code=12345",
+    "description": "(横版全屏&竖版半屏)高画质捕鱼",
+    "remark": "",
+    "icon": "image8.png",
+    "screenshots": [
+      "image9.png",
+      "image10.png",
+      "image11.png"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "捕鱼传奇",
+    "type": "捕鱼",
+    "url": "https://liebaores.qidian2024.com/confirm/fish/8/index.html?code=12345",
+    "description": "(横版全屏&竖版半屏)捕鱼",
+    "remark": "",
+    "icon": "image12.png",
+    "screenshots": [
+      "image13.png",
+      "image14.png",
+      "image15.png"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "富豪slot",
+    "type": "slots",
+    "url": "http://lmtest.qigame1024.com:9100/res/test/richslots/5/index.html?code=12345",
+    "description": "(横版全屏)银行富豪风格slots",
+    "remark": "",
+    "icon": "image16.png",
+    "screenshots": [
+      "image17.png",
+      "image18.png",
+      "image19.png"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "埃及slot",
+    "type": "slots",
+    "url": "http://lmtest.qigame1024.com:9100/res/test/egypt_slots/5/index.html?code=66651",
+    "description": "(竖版全屏)埃及风格slots",
+    "remark": "",
+    "icon": "image20.png",
+    "screenshots": [
+      "image21.png",
+      "image22.png",
+      "image23.png"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "足球slot",
+    "type": "slots",
+    "url": "http://lmtest.qigame1024.com:9100/res/test/soccer_slots/5/index.html?code=66651",
+    "description": "(横版全屏)世界杯题材slots",
+    "remark": "",
+    "icon": "image24.png",
+    "screenshots": [
+      "image25.png",
+      "image26.png"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "女巫slot",
+    "type": "slots",
+    "url": "http://lmtest.qigame1024.com:9100/res/test/witchSlots/3/index.html?code=66651",
+    "description": "(竖版全屏)魔幻风格slots",
+    "remark": "",
+    "icon": "image27.png",
+    "screenshots": [
+      "image28.png",
+      "image29.png"
+    ]
+  },
+  {
+    "id": 9,
+    "name": "恶魔银行slot",
+    "type": "slots",
+    "url": "http://lmtest.qigame1024.com:9100/res/test/devilSlots/2/index.html?code=66651",
+    "description": "(横版全屏)小恶魔题材slots",
+    "remark": "",
+    "icon": "image30.png",
+    "screenshots": [
+      "image31.png",
+      "image32.png",
+      "image33.png"
+    ]
+  },
+  {
+    "id": 10,
+    "name": "阿努比斯秘宝slot",
+    "type": "slots",
+    "url": "http://lmtest.qigame1024.com:9100/res/test/anubisSlots/2/index.html?code=66651",
+    "description": "(横版全屏)消除类slots",
+    "remark": "",
+    "icon": "image34.png",
+    "screenshots": [
+      "image35.png",
+      "image36.png",
+      "image37.png"
+    ]
+  },
+  {
+    "id": 11,
+    "name": "多彩虎",
+    "type": "slots",
+    "url": "http://lmtest.qigame1024.com:9100/res/test/wealthTigerSlots/5/index.html?code=66651",
+    "description": "(竖版全屏)Q版生肖虎slots",
+    "remark": "",
+    "icon": "image38.png",
+    "screenshots": [
+      "image39.png",
+      "image40.png",
+      "image41.png"
+    ]
+  },
+  {
+    "id": 12,
+    "name": "半屏<骰宝>",
+    "type": "多人押注",
+    "url": "http://lmtest.qigame1024.com:9100/res/test/sicbolive/4/index.html?code=66651",
+    "description": "(横版全屏&竖版半屏)经典百家乐",
+    "remark": "",
+    "icon": "image42.png",
+    "screenshots": [
+      "image43.png",
+      "image44.png"
+    ]
+  },
+  {
+    "id": 13,
+    "name": "彩票",
+    "type": "刮彩票",
+    "url": "http://lmtest.qigame1024.com:9100/res/test/lottery/1/index.html?code=66651",
+    "description": "(横版全屏)刮彩票",
+    "remark": "",
+    "icon": "image45.png",
+    "screenshots": [
+      "image46.png",
+      "image47.png",
+      "image48.png"
+    ]
+  },
+  {
+    "id": 14,
+    "name": "轮盘",
+    "type": "转盘",
+    "url": "http://lmtest.qigame1024.com:9100/res/test/wheel/6/index.html?code=66651",
+    "description": "(竖版全屏)转盘",
+    "remark": "",
+    "icon": "image49.png",
+    "screenshots": [
+      "image50.png",
+      "image51.png"
+    ]
+  },
+  {
+    "id": 15,
+    "name": "法老宝藏",
+    "type": "greedybox",
+    "url": "http://lmtest.qigame1024.com:9100/res/test/pharaohTreasure/31/index.html?code=66651",
+    "description": "(竖版全屏&竖版半屏)greedy box",
+    "remark": "",
+    "icon": "image52.png",
+    "screenshots": [
+      "image53.png",
+      "image54.png",
+      "image55.png"
+    ]
+  },
+  {
+    "id": 16,
+    "name": "战机",
+    "type": "类捕鱼",
+    "url": "https://liebaores.qidian2024.com/confirm/fly/8/index.html?code=12345",
+    "description": "(竖版全屏)飞机游戏",
+    "remark": "",
+    "icon": "image56.png",
+    "screenshots": [
+      "image57.png",
+      "image58.png",
+      "image59.png"
+    ]
+  },
+  {
+    "id": 17,
+    "name": "金钱大亨",
+    "type": "slots",
+    "url": "https://livemeprores.qidian2024.com/confirm/cashslots/41/index.html?code=guest_66651",
+    "description": "(竖版全屏)银行富豪风格slots",
+    "remark": "",
+    "icon": "image60.png",
+    "screenshots": [
+      "image61.png",
+      "image62.png",
+      "image63.png",
+      "image64.png"
+    ]
+  },
+  {
+    "id": 18,
+    "name": "捕鱼派对",
+    "type": "捕鱼",
+    "url": "https://livemeprores.qidian2024.com/confirm/fishparty/29/index.html?code=guest_66651",
+    "description": "(横版全屏)3D高画质捕鱼",
+    "remark": "",
+    "icon": "image65.png",
+    "screenshots": [
+      "image66.png",
+      "image67.png",
+      "image68.png"
+    ]
+  },
+  {
+    "id": 19,
+    "name": "丰收大亨slot",
+    "type": "slots",
+    "url": "https://livemeprores.qidian2024.com/confirm/farmslots/35/index.html?code=guest_45646",
+    "description": "(横版全屏)农场风格slots",
+    "remark": "",
+    "icon": "image69.png",
+    "screenshots": [
+      "image70.png",
+      "image71.png",
+      "image72.png"
+    ]
+  },
+  {
+    "id": 20,
+    "name": "宝石矿工",
+    "type": "slots",
+    "url": "https://livemeprores.qidian2024.com/confirm/gemslots/14/index.html?code=guest_66651",
+    "description": "(横版全屏)矿工消除类slots",
+    "remark": "",
+    "icon": "image73.png",
+    "screenshots": [
+      "image74.png",
+      "image75.png",
+      "image76.png"
+    ]
+  },
+  {
+    "id": 21,
+    "name": "龙之宝石",
+    "type": "slots",
+    "url": "https://livemeprores.qidian2024.com/confirm/dragonslots/15/index.html?code=guest_66651",
+    "description": "(横版全屏)卡通龙题材slots",
+    "remark": "",
+    "icon": "image77.png",
+    "screenshots": [
+      "image78.png",
+      "image79.png",
+      "image80.png"
+    ]
+  },
+  {
+    "id": 22,
+    "name": "幸运财富",
+    "type": "slots",
+    "url": "https://livemeprores.qidian2024.com/confirm/luckyslots/11/index.html?code=guest_66651",
+    "description": "(横版全屏)财神风格slots",
+    "remark": "",
+    "icon": "image81.png",
+    "screenshots": [
+      "image82.png",
+      "image83.png",
+      "image84.png"
+    ]
+  },
+  {
+    "id": 23,
+    "name": "神之财富",
+    "type": "slots",
+    "url": "https://livemeprores.qidian2024.com/confirm/powerslots/17/index.html?code=guest_66651",
+    "description": "(横版全屏)宙斯风格slots",
+    "remark": "",
+    "icon": "image85.png",
+    "screenshots": [
+      "image86.png",
+      "image87.png",
+      "image88.png"
+    ]
+  },
+  {
+    "id": 24,
+    "name": "海洋公主",
+    "type": "slots",
+    "url": "https://livemeprores.qidian2024.com/confirm/oceanslots/32/index.html?code=guest_66651",
+    "description": "(竖版全屏)海洋风格slots",
+    "remark": "",
+    "icon": "image89.png",
+    "screenshots": [
+      "image90.png",
+      "image91.png"
+    ]
+  },
+  {
+    "id": 25,
+    "name": "甜趣派对",
+    "type": "greedy",
+    "url": "https://livemeprores.qidian2024.com/confirm/sweetdessert/14/index.html?code=guest_66651",
+    "description": "(竖版全屏/半屏)水果风格greedy box",
+    "remark": "",
+    "icon": "image92.png",
+    "screenshots": [
+      "image93.png",
+      "image94.png"
+    ]
+  },
+  {
+    "id": 26,
+    "name": "蜜蜂slots",
+    "type": "slots",
+    "url": "https://demores.qigame1024.com/demo/confirm/honeyslots/5/index.html?lang=en&token=48de31a96bc870955c083f991cebd339",
+    "description": "(横版全屏)3x3 bingo slots",
+    "remark": "",
+    "icon": "image95.png",
+    "screenshots": []
+  }
+]
